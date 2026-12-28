@@ -4,7 +4,7 @@ Capa Wallet is an interactive, browser-based demo for displaying and sharing tra
 
 > **Demo data only.** The names and banking details shown are fictional. Do not send money using them. Capa Wallet does not connect to bank accounts, store funds, or process payments.
 
-**Try the demo:** [capa-wallet.pages.dev](https://capa-wallet.pages.dev)
+**Try the demo:** [wallet.ingcapadev.com](https://wallet.ingcapadev.com)
 
 ## 🥃 Preview
 
